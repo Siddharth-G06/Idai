@@ -1922,16 +1922,17 @@
       "classification_confidence": "high",
       "party": "AIADMK",
       "year": 2021,
-      "status": "unfulfilled",
-      "similarity_score": 0.3451,
-      "matched_headline": "T.N. government accords administrative sanction of ₹6,513 crore for 2,221 roadworks",
-      "matched_url": "https://www.thehindu.com/news/cities/chennai/tn-government-accords-administrative-sanction-of-6513-crore-for-2221-roadworks/article71716883.ece",
-      "matched_date": "Thu, 19 Nov 2026 00:16:20 +0530",
+      "status": "fulfilled",
+      "similarity_score": 0.3869,
+      "matched_headline": "Govt. working in a focused manner to create jobs: T.N. Minister",
+      "matched_url": "https://www.thehindu.com/news/national/tamil-nadu/govt-working-in-a-focused-manner-to-create-jobs-tn-minister/article71792357.ece",
+      "matched_date": "Tue, 08 Dec 2026 22:31:21 +0530",
       "match_valid": true,
       "specificity_score": 0.0,
       "specificity": "low",
       "promising_party": "DMK",
-      "ruling_at_time": "unknown"
+      "ruling_at_time": "unknown",
+      "credit_party": "DMK"
     },
     {
       "id": "aiadmk_2021_079",
