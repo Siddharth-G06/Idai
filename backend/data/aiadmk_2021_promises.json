@@ -1874,16 +1874,17 @@
       "classification_confidence": "high",
       "party": "AIADMK",
       "year": 2021,
-      "status": "unfulfilled",
-      "similarity_score": 0.3364,
-      "matched_headline": "The story of a ‘Government Farm Village’ in Madras",
-      "matched_url": "https://www.thehindu.com/news/cities/chennai/the-story-of-a-government-farm-village-in-madras/article71494494.ece",
-      "matched_date": "Wed, 23 Sep 2026 03:05:08 +0530",
+      "status": "fulfilled",
+      "similarity_score": 0.3552,
+      "matched_headline": "T.N. govt. begins process to convert short-term farm loans into medium-term loans in 24 drought-hit districts",
+      "matched_url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-begins-process-to-convert-short-term-farm-loans-into-medium-term-loans-in-24-drought-hit-districts/article71853889.ece",
+      "matched_date": "Thu, 24 Dec 2026 22:16:31 +0530",
       "match_valid": true,
       "specificity_score": 0.0,
       "specificity": "low",
       "promising_party": "DMK",
-      "ruling_at_time": "DMK"
+      "ruling_at_time": "unknown",
+      "credit_party": "DMK"
     },
     {
       "id": "aiadmk_2021_077",
