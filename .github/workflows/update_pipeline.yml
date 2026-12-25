@@ -50,7 +50,7 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: |
           cd backend
-          python run_pipeline.py --skip-fetch
+          python run_pipeline.py --skip-fetch --skip-parse
           echo "{\"last_updated\": \"$(date -u +%Y-%m-%dT%H:%M:%SZ)\"}" > data/metadata.json
 
       - name: Check if data files changed
