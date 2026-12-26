@@ -2293,16 +2293,17 @@
       "classification_confidence": "low",
       "party": "AIADMK",
       "year": 2016,
-      "status": "unfulfilled",
-      "similarity_score": 0.3299,
-      "matched_headline": "T.N. government to celebrate State’s history on both July 18 and November 1, says Vijay",
-      "matched_url": "https://www.thehindu.com/news/national/tamil-nadu/tn-government-to-celebrate-states-history-on-both-july-18-and-november-1-says-vijay/article71238296.ece",
-      "matched_date": "Sun, 19 Jul 2026 00:49:45 +0530",
+      "status": "fulfilled",
+      "similarity_score": 0.3635,
+      "matched_headline": "75th annual music festival at Samajam to begin from New Year in Madurai",
+      "matched_url": "https://www.thehindu.com/news/cities/Madurai/75th-annual-music-festival-at-samajam-to-begin-from-new-year-in-madurai/article71858658.ece",
+      "matched_date": "Sat, 26 Dec 2026 14:17:56 +0530",
       "match_valid": true,
       "specificity_score": 0.2,
       "specificity": "low",
       "promising_party": "DMK",
-      "ruling_at_time": "DMK"
+      "ruling_at_time": "DMK",
+      "credit_party": "DMK"
     },
     {
       "id": "aiadmk_2016_094",
