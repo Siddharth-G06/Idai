@@ -292,16 +292,17 @@
       "classification_confidence": "medium",
       "party": "AIADMK",
       "year": 2021,
-      "status": "unfulfilled",
-      "similarity_score": 0.3158,
-      "matched_headline": "The Hindu Sustainability Dialogues 2026 to be held on December 16",
-      "matched_url": "https://www.thehindu.com/news/cities/chennai/the-hindu-sustainability-dialogues-2026-to-be-held-on-december-16/article71814378.ece",
-      "matched_date": "Mon, 14 Dec 2026 21:44:17 +0530",
+      "status": "fulfilled",
+      "similarity_score": 0.42,
+      "matched_headline": "Students get ‘Board games with library’ section at District Central Library in Ranipet to encourage reading habit",
+      "matched_url": "https://www.thehindu.com/news/national/tamil-nadu/students-get-board-games-with-library-section-at-district-central-library-in-ranipet-to-encourage-reading-habit/article71859145.ece",
+      "matched_date": "Sat, 26 Dec 2026 19:12:17 +0530",
       "match_valid": true,
       "specificity_score": 0.0,
       "specificity": "low",
       "promising_party": "DMK",
-      "ruling_at_time": "DMK"
+      "ruling_at_time": "DMK",
+      "credit_party": "DMK"
     },
     {
       "id": "aiadmk_2021_013",

@@ -50,14 +50,14 @@
     "period": "2021-2026",
     "note": "AIADMK in opposition 2021-2026; score = promises advocated for",
     "total": 104,
-    "fulfilled": 67.0,
-    "score": 64.4,
+    "fulfilled": 68.0,
+    "score": 65.4,
     "avg_llm_confidence": 0.0,
     "categories": {
       "infrastructure": {
         "total": 26.5,
-        "fulfilled": 19.0,
-        "score": 71.7
+        "fulfilled": 20.0,
+        "score": 75.5
       },
       "employment": {
         "total": 10.0,
