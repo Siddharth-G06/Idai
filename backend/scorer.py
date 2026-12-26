@@ -54,7 +54,8 @@ def run():
             "note":    "",
         })
 
-        raw_data  = json.load(open(path, encoding="utf-8"))
+        with open(path, encoding="utf-8") as f:
+            raw_data = json.load(f)
         data      = raw_data["promises"] if isinstance(raw_data, dict) and "promises" in raw_data else raw_data
         
         total     = len(data)
