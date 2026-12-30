@@ -142,8 +142,8 @@
     "period": "2021-2026",
     "note": "DMK ruled TN 2021-2026; score = promises implemented",
     "total": 671,
-    "fulfilled": 626.4,
-    "score": 93.4,
+    "fulfilled": 627.4,
+    "score": 93.5,
     "avg_llm_confidence": 0.0,
     "categories": {
       "infrastructure": {
@@ -173,8 +173,8 @@
       },
       "education": {
         "total": 37.0,
-        "fulfilled": 31.4,
-        "score": 84.9
+        "fulfilled": 32.4,
+        "score": 87.6
       },
       "healthcare": {
         "total": 49.5,
